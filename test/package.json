@@ -1,0 +1,12 @@
+{
+  "name": "test",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/supertest": "^6.0.3",
+    "supertest": "^7.1.4"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
